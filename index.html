@@ -49,9 +49,8 @@
         .met-label { font-size: 11px; font-weight: 600; text-transform: uppercase; color: var(--gray-sub); margin-bottom: 4px; display: block; }
         .met-val { font-size: 18px; font-weight: 600; }
 
-        /* Main nav */
         .main-nav { display: flex; background: #e2e8f0; padding: 4px; border-radius: 12px; margin-bottom: 16px; }
-        .nav-btn { flex: 1; padding: 9px 6px; border: none; border-radius: 9px; font-size: 13px; font-weight: 600; cursor: pointer; color: var(--gray-sub); background: transparent; font-family: inherit; display: flex; align-items: center; justify-content: center; gap: 4px; }
+        .nav-btn { flex: 1; padding: 9px 4px; border: none; border-radius: 9px; font-size: 12px; font-weight: 600; cursor: pointer; color: var(--gray-sub); background: transparent; font-family: inherit; display: flex; align-items: center; justify-content: center; gap: 3px; }
         .nav-btn.active { background: white; color: var(--dark); box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
 
         .card { background: var(--card); border-radius: var(--radius-xl); padding: 20px; border: 1px solid var(--border); box-shadow: var(--shadow); }
@@ -84,22 +83,18 @@
         .btn-save:active { opacity: 0.85; }
         #saveStatus { text-align: center; font-size: 12px; margin-top: 8px; min-height: 18px; color: var(--gray-sub); }
 
-        /* Filter bar */
-        .filter-bar { display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; -webkit-overflow-scrolling: touch; }
+        .filter-bar { display: flex; gap: 8px; margin-bottom: 12px; overflow-x: auto; padding-bottom: 4px; -webkit-overflow-scrolling: touch; }
         .filter-bar::-webkit-scrollbar { display: none; }
         .filter-chip { padding: 6px 14px; border-radius: 20px; border: 1px solid var(--border); background: white; font-size: 13px; font-weight: 500; cursor: pointer; white-space: nowrap; color: var(--gray-sub); font-family: inherit; flex-shrink: 0; }
         .filter-chip.active { background: var(--dark); color: white; border-color: var(--dark); }
         .filter-chip.inc-chip.active { background: var(--primary); border-color: var(--primary); }
         .filter-chip.exp-chip.active { background: var(--danger); border-color: var(--danger); }
 
-        .cat-filter-wrap { margin-bottom: 10px; }
-        .cat-filter-scroll { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; -webkit-overflow-scrolling: touch; }
+        .cat-filter-scroll { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; -webkit-overflow-scrolling: touch; margin-bottom: 10px; }
         .cat-filter-scroll::-webkit-scrollbar { display: none; }
         .cat-chip { padding: 5px 12px; border-radius: 20px; border: 1px solid var(--border); background: white; font-size: 12px; cursor: pointer; white-space: nowrap; color: var(--gray-sub); font-family: inherit; flex-shrink: 0; }
         .cat-chip.active { background: var(--dark); color: white; border-color: var(--dark); }
 
-        /* Transaction list */
-        .list-section { }
         .tx-card { background: white; padding: 13px 14px; border-radius: 14px; border: 1px solid var(--border); margin-bottom: 8px; display: flex; align-items: center; gap: 12px; cursor: pointer; }
         .tx-card:active { background: #f8fafc; }
         .tx-icon { width: 40px; height: 40px; border-radius: 11px; display: flex; align-items: center; justify-content: center; font-size: 17px; flex-shrink: 0; }
@@ -113,10 +108,6 @@
         .tx-val-amt { font-weight: 600; font-size: 15px; }
         .tx-val-date { font-size: 11px; color: var(--gray-sub); margin-top: 2px; }
 
-        /* Category manager */
-        .tab-nav { display: flex; background: #e2e8f0; padding: 3px; border-radius: 10px; margin-bottom: 14px; }
-        .tab-btn2 { flex: 1; padding: 8px; border: none; border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer; color: var(--gray-sub); background: transparent; font-family: inherit; }
-        .tab-btn2.active { background: white; color: var(--dark); box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
         .tags-wrap { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; min-height: 20px; }
         .tag { display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 20px; font-size: 12px; background: #f1f5f9; border: 1px solid var(--border); color: var(--dark); }
         .tag-x { background: none; border: none; cursor: pointer; color: var(--gray-sub); font-size: 15px; line-height: 1; padding: 0; }
@@ -136,30 +127,30 @@
         .cal-dow { text-align: center; font-size: 11px; font-weight: 600; color: var(--gray-sub); padding: 4px 0; }
         .cal-dow:first-child { color: var(--danger); }
         .cal-dow:last-child { color: #6366f1; }
-        .cal-cell { border-radius: 10px; padding: 4px 2px 6px; text-align: center; cursor: pointer; min-height: 60px; transition: .12s; border: 1px solid transparent; }
+        .cal-cell { border-radius: 10px; padding: 4px 2px 6px; text-align: center; cursor: pointer; min-height: 58px; border: 1px solid transparent; }
         .cal-cell:active { background: #f1f5f9; }
         .cal-cell.other-month { opacity: .3; pointer-events: none; }
         .cal-cell.today { border-color: var(--primary); }
         .cal-cell.selected { background: var(--dark); }
-        .cal-cell.selected .cal-day { color: white; }
-        .cal-day { font-size: 13px; font-weight: 600; color: var(--dark); margin-bottom: 3px; }
+        .cal-day { font-size: 13px; font-weight: 600; color: var(--dark); margin-bottom: 2px; }
         .cal-cell.today .cal-day { color: var(--primary); }
         .cal-cell.selected .cal-day { color: white; }
-        .cal-inc { font-size: 10px; color: #047857; font-weight: 600; line-height: 1.3; }
-        .cal-exp { font-size: 10px; color: #be123c; font-weight: 600; line-height: 1.3; }
+        .cal-inc { font-size: 10px; color: #047857; font-weight: 600; line-height: 1.4; }
+        .cal-exp { font-size: 10px; color: #be123c; font-weight: 600; line-height: 1.4; }
+        .cal-cell.selected .cal-inc { color: #6ee7b7; }
+        .cal-cell.selected .cal-exp { color: #fda4af; }
         .cal-dot-wrap { display: flex; justify-content: center; gap: 2px; margin-top: 2px; }
         .cal-dot { width: 4px; height: 4px; border-radius: 50%; }
-
-        .cal-detail { margin-top: 14px; padding: 14px; background: #f8fafc; border-radius: 14px; border: 1px solid var(--border); }
-        .cal-detail-title { font-size: 14px; font-weight: 600; margin-bottom: 10px; color: var(--dark); }
-        .cal-detail-row { display: flex; justify-content: space-between; font-size: 13px; padding: 4px 0; border-bottom: 1px solid var(--border); }
-        .cal-detail-row:last-child { border-bottom: none; }
-        .cal-summary { display: flex; gap: 10px; margin-bottom: 10px; }
-        .cal-sum-item { flex: 1; background: white; border-radius: 10px; padding: 10px; border: 1px solid var(--border); text-align: center; }
+        .cal-detail { margin-top: 12px; padding: 14px; background: #f8fafc; border-radius: 14px; border: 1px solid var(--border); }
+        .cal-detail-title { font-size: 14px; font-weight: 600; margin-bottom: 10px; }
+        .cal-summary { display: flex; gap: 8px; margin-bottom: 10px; }
+        .cal-sum-item { flex: 1; background: white; border-radius: 10px; padding: 10px 8px; border: 1px solid var(--border); text-align: center; }
         .cal-sum-label { font-size: 11px; color: var(--gray-sub); margin-bottom: 2px; }
-        .cal-sum-val { font-size: 14px; font-weight: 600; }
+        .cal-sum-val { font-size: 13px; font-weight: 600; }
+        .cal-detail-row { display: flex; justify-content: space-between; font-size: 13px; padding: 6px 0; border-bottom: 1px solid var(--border); gap: 8px; }
+        .cal-detail-row:last-child { border-bottom: none; }
+        .cal-detail-left { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-        /* Slip modal */
         .slip-modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.92); z-index: 1000; align-items: center; justify-content: center; flex-direction: column; }
         .slip-modal.show { display: flex; }
         .slip-modal img { max-width: 95vw; max-height: 85vh; object-fit: contain; border-radius: 8px; }
@@ -175,7 +166,6 @@
 </head>
 <body>
 <div class="container">
-
     <div class="header">
         <div class="app-identity">
             <div class="logo">฿</div>
@@ -211,7 +201,7 @@
     </div>
 
     <div class="main-nav">
-        <button class="nav-btn active" onclick="showPage('add',this)">➕ เพิ่มรายการ</button>
+        <button class="nav-btn active" onclick="showPage('add',this)">➕ เพิ่ม</button>
         <button class="nav-btn" onclick="showPage('list',this)">📋 รายการ</button>
         <button class="nav-btn" onclick="showPage('calendar',this)">📅 ปฏิทิน</button>
         <button class="nav-btn" onclick="showPage('cats',this)">🏷 หมวด</button>
@@ -261,19 +251,13 @@
 
     <!-- PAGE: LIST -->
     <div id="page-list" class="page">
-        <!-- type filter -->
         <div class="filter-bar">
             <button class="filter-chip active" onclick="setTypeFilter('',this)">ทั้งหมด</button>
             <button class="filter-chip inc-chip" onclick="setTypeFilter('Income',this)">⬆ รายรับ</button>
             <button class="filter-chip exp-chip" onclick="setTypeFilter('Expense',this)">⬇ รายจ่าย</button>
         </div>
-        <!-- category filter -->
-        <div class="cat-filter-wrap">
-            <div class="cat-filter-scroll" id="catFilterScroll"></div>
-        </div>
-        <div class="section-title">
-            รายการ <span class="tx-count-badge" id="listCount"></span>
-        </div>
+        <div class="cat-filter-scroll" id="catFilterScroll"></div>
+        <div class="section-title">รายการ <span class="tx-count-badge" id="listCount"></span></div>
         <div id="txList"></div>
     </div>
 
@@ -295,22 +279,15 @@
         <div class="card">
             <div class="cat-title"><span class="cat-dot" style="background:#10b981"></span>รายรับ</div>
             <div class="tags-wrap" id="incTags"></div>
-            <div class="cat-add-row">
-                <input id="newInc" placeholder="ชื่อหมวดใหม่..."/>
-                <button onclick="addCat('income')">+ เพิ่ม</button>
-            </div>
+            <div class="cat-add-row"><input id="newInc" placeholder="ชื่อหมวดใหม่..."/><button onclick="addCat('income')">+ เพิ่ม</button></div>
             <hr class="divider"/>
             <div class="cat-title"><span class="cat-dot" style="background:#f43f5e"></span>รายจ่าย</div>
             <div class="tags-wrap" id="expTags"></div>
-            <div class="cat-add-row">
-                <input id="newExp" placeholder="ชื่อหมวดใหม่..."/>
-                <button onclick="addCat('expense')">+ เพิ่ม</button>
-            </div>
+            <div class="cat-add-row"><input id="newExp" placeholder="ชื่อหมวดใหม่..."/><button onclick="addCat('expense')">+ เพิ่ม</button></div>
         </div>
     </div>
 </div>
 
-<!-- Slip modal -->
 <div class="slip-modal" id="slipModal" onclick="closeSlipModal()">
     <img id="modalImg" src="" alt="สลิป"/>
     <button class="slip-modal-close" onclick="closeSlipModal()">ปิด</button>
@@ -334,15 +311,30 @@ let catFilter = '';
 let calYear, calMonth, calSelected = null;
 
 const fmt = n => '฿' + Number(n).toLocaleString('th-TH', {minimumFractionDigits:2, maximumFractionDigits:2});
-const fmtShort = n => {
-    const abs = Math.abs(n);
-    if (abs >= 1000) return (n/1000).toFixed(1) + 'K';
-    return Math.round(n).toString();
-};
+const fmtShort = n => { const a = Math.abs(n); return a >= 1000 ? (n/1000).toFixed(1)+'K' : Math.round(n).toString(); };
+
+// ฟังก์ชันแก้ date format จาก Sheet (รองรับทั้ง ISO timestamp และ YYYY-MM-DD)
+function parseDate(raw) {
+    if (!raw) return '';
+    const s = String(raw).trim();
+    // ถ้าเป็น ISO timestamp เช่น 2026-04-03T07:00:00.000Z
+    if (s.includes('T')) {
+        return s.split('T')[0]; // ตัดเอาแค่ YYYY-MM-DD
+    }
+    // ถ้าเป็น Date object จาก Sheets (เช่น "Thu Apr 03 2026 07:00:00 GMT+0700")
+    if (s.includes(' ') && s.length > 10) {
+        const d = new Date(s);
+        if (!isNaN(d)) {
+            return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+        }
+    }
+    // ถ้าเป็น YYYY-MM-DD อยู่แล้ว
+    return s.substring(0, 10);
+}
+
 const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; };
 const todayStr = today();
 
-// --- Page nav ---
 function showPage(id, el) {
     document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
     document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
@@ -352,7 +344,6 @@ function showPage(id, el) {
     if (id === 'calendar') renderCalendar();
 }
 
-// --- Slip ---
 function handleSlip(input) {
     const file = input.files[0]; if (!file) return;
     const reader = new FileReader();
@@ -380,20 +371,18 @@ function closeSlipModal() {
     document.body.style.overflow = '';
 }
 
-// --- Connection ---
 function setConnStatus(state, msg) {
-    document.getElementById('connDot').className = 'conn-dot ' + (state === 'ok' ? 'ok' : state === 'err' ? 'err' : '');
+    document.getElementById('connDot').className = 'conn-dot ' + (state==='ok'?'ok':state==='err'?'err':'');
     const txt = document.getElementById('connTxt');
-    txt.className = 'conn-txt ' + (state === 'ok' ? 'ok' : state === 'err' ? 'err' : '');
+    txt.className = 'conn-txt ' + (state==='ok'?'ok':state==='err'?'err':'');
     txt.textContent = msg;
 }
 
-// --- Type select ---
 function selectType(t) {
     curType = t; const isInc = t === 'Income';
-    document.getElementById('pillInc').className = 'type-pill' + (isInc ? ' active-inc' : '');
-    document.getElementById('pillExp').className = 'type-pill' + (!isInc ? ' active-exp' : '');
-    document.getElementById('btnSave').className = 'btn-save ' + (isInc ? 'btn-inc' : 'btn-exp');
+    document.getElementById('pillInc').className = 'type-pill' + (isInc?' active-inc':'');
+    document.getElementById('pillExp').className = 'type-pill' + (!isInc?' active-exp':'');
+    document.getElementById('btnSave').className = 'btn-save ' + (isInc?'btn-inc':'btn-exp');
     updateCatSelect();
 }
 function updateCatSelect() {
@@ -401,30 +390,27 @@ function updateCatSelect() {
     document.getElementById('fCategory').innerHTML = c.map(x => `<option>${x}</option>`).join('');
 }
 
-// --- Category manager ---
 function renderTags() {
     ['income','expense'].forEach(t => {
-        document.getElementById(t + 'Tags').innerHTML = cats[t].map(c =>
+        document.getElementById(t+'Tags').innerHTML = cats[t].map(c =>
             `<span class="tag">${c}<button class="tag-x" onclick="removeCat('${t}','${c}')">×</button></span>`
         ).join('');
     });
-    updateCatSelect();
-    buildCatFilter();
+    updateCatSelect(); buildCatFilter();
 }
 function addCat(t) {
-    const inp = document.getElementById(t === 'income' ? 'newInc' : 'newExp');
+    const inp = document.getElementById(t==='income'?'newInc':'newExp');
     const v = inp.value.trim();
     if (v && !cats[t].includes(v)) cats[t].push(v);
     inp.value = ''; renderTags();
 }
 function removeCat(t, n) { cats[t] = cats[t].filter(c => c !== n); renderTags(); }
 
-// --- Category filter chips ---
 function buildCatFilter() {
-    const usedCats = [...new Set(txs.filter(t => !typeFilter || t.type === typeFilter).map(t => t.category))].filter(Boolean);
+    const used = [...new Set(txs.filter(t => !typeFilter || t.type===typeFilter).map(t => t.category))].filter(Boolean);
     const el = document.getElementById('catFilterScroll');
     el.innerHTML = `<button class="cat-chip ${catFilter===''?'active':''}" onclick="setCatFilter('',this)">ทุกหมวด</button>` +
-        usedCats.map(c => `<button class="cat-chip ${catFilter===c?'active':''}" onclick="setCatFilter('${c}',this)">${c}</button>`).join('');
+        used.map(c => `<button class="cat-chip ${catFilter===c?'active':''}" onclick="setCatFilter('${c}',this)">${c}</button>`).join('');
 }
 function setTypeFilter(f, el) {
     typeFilter = f; catFilter = '';
@@ -439,26 +425,24 @@ function setCatFilter(f, el) {
     renderList();
 }
 
-// --- Summary ---
 function updateSummary() {
     let inc = 0, exp = 0;
-    txs.forEach(t => { if (t.type === 'Income') inc += +t.amount || 0; else exp += +t.amount || 0; });
+    txs.forEach(t => { if (t.type==='Income') inc += +t.amount||0; else exp += +t.amount||0; });
     document.getElementById('totalIncome').textContent = fmt(inc);
     document.getElementById('totalExpense').textContent = fmt(exp);
-    document.getElementById('totalBalance').textContent = fmt(inc - exp);
+    document.getElementById('totalBalance').textContent = fmt(inc-exp);
 }
 
-// --- Transaction list ---
 function renderList() {
     let data = [...txs];
-    if (typeFilter) data = data.filter(t => t.type === typeFilter);
-    if (catFilter) data = data.filter(t => t.category === catFilter);
+    if (typeFilter) data = data.filter(t => t.type===typeFilter);
+    if (catFilter) data = data.filter(t => t.category===catFilter);
     data.sort((a,b) => new Date(b.date) - new Date(a.date));
     document.getElementById('listCount').textContent = data.length ? `${data.length} รายการ` : '';
     const list = document.getElementById('txList');
     if (!data.length) { list.innerHTML = '<div class="empty">ไม่มีรายการ</div>'; updateSummary(); return; }
-    list.innerHTML = data.map((t, i) => {
-        const isInc = t.type === 'Income';
+    list.innerHTML = data.map(t => {
+        const isInc = t.type==='Income';
         const slipBadge = t.slip ? `<span class="slip-badge">📎 สลิป</span>` : '';
         return `<div class="tx-card" onclick="${t.slip?`openSlipModal('${t.slip}')`:''}" >
             <div class="tx-icon ${isInc?'inc':'exp'}">${isInc?'💰':'💸'}</div>
@@ -475,7 +459,6 @@ function renderList() {
     updateSummary();
 }
 
-// --- Add transaction ---
 function clearForm() {
     document.getElementById('fDate').value = today();
     document.getElementById('fItem').value = '';
@@ -483,6 +466,7 @@ function clearForm() {
     document.getElementById('saveStatus').textContent = '';
     removeSlip();
 }
+
 async function addTransaction() {
     const d = {
         date: document.getElementById('fDate').value,
@@ -494,58 +478,67 @@ async function addTransaction() {
         note: '', slip: currentSlip ? currentSlip.data : null
     };
     const st = document.getElementById('saveStatus');
-    if (!d.date || !d.item || !d.amount) { st.textContent = '⚠ กรุณากรอกวันที่ รายการ และจำนวนเงิน'; return; }
+    if (!d.date||!d.item||!d.amount) { st.textContent='⚠ กรุณากรอกวันที่ รายการ และจำนวนเงิน'; return; }
     st.textContent = '⏳ กำลังบันทึก...';
     txs.push(d); updateSummary();
     try {
         await fetch(SCRIPT_URL, {
-            method: 'POST', mode: 'no-cors',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ row: [d.date, d.type, d.category, d.item, d.payment, d.amount, d.slip ? '📎 มีสลิป' : ''] })
+            method:'POST', mode:'no-cors',
+            headers:{'Content-Type':'application/json'},
+            body: JSON.stringify({row:[d.date,d.type,d.category,d.item,d.payment,d.amount,d.slip?'📎 มีสลิป':'']})
         });
         st.textContent = currentSlip ? '✓ บันทึกแล้ว (สลิปเก็บในเครื่อง)' : '✓ บันทึกลง Google Sheets แล้ว';
-    } catch(e) { st.textContent = 'บันทึกในเครื่อง (' + e.message + ')'; }
+    } catch(e) { st.textContent = 'บันทึกในเครื่อง ('+e.message+')'; }
     setTimeout(clearForm, 1800);
 }
 
-// --- Sheet sync ---
 async function loadFromSheet() {
-    setConnStatus('loading', 'กำลังโหลดข้อมูล...');
+    setConnStatus('loading','กำลังโหลดข้อมูล...');
     try {
-        const res = await fetch(SCRIPT_URL + '?t=' + Date.now());
-        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const res = await fetch(SCRIPT_URL+'?t='+Date.now());
+        if (!res.ok) throw new Error('HTTP '+res.status);
         const data = await res.json();
         txs = [];
-        (data.values || []).slice(1).forEach(row => {
-            if (row[0]) txs.push({ date:row[0], type:row[1]||'', category:row[2]||'', item:row[3]||'', payment:row[4]||'', amount:row[5]||0, note:row[6]||'', slip:null });
+        (data.values||[]).slice(1).forEach(row => {
+            if (!row[0]) return;
+            txs.push({
+                date: parseDate(row[0]),   // ← แก้ตรงนี้ ใช้ parseDate แทน
+                type: row[1]||'',
+                category: row[2]||'',
+                item: row[3]||'',
+                payment: row[4]||'',
+                amount: row[5]||0,
+                note: row[6]||'',
+                slip: null
+            });
         });
         updateSummary(); buildCatFilter(); renderList(); renderCalendar();
         setConnStatus('ok', `เชื่อมต่อแล้ว — ${txs.length} รายการ`);
-    } catch(e) { setConnStatus('err', 'เชื่อมต่อไม่ได้: ' + e.message); }
+    } catch(e) { setConnStatus('err','เชื่อมต่อไม่ได้: '+e.message); }
 }
 
-// --- Calendar ---
-function calPrev() { calMonth--; if (calMonth < 0) { calMonth = 11; calYear--; } renderCalendar(); }
-function calNext() { calMonth++; if (calMonth > 11) { calMonth = 0; calYear++; } renderCalendar(); }
+// Calendar
+function calPrev() { calMonth--; if (calMonth<0){calMonth=11;calYear--;} renderCalendar(); }
+function calNext() { calMonth++; if (calMonth>11){calMonth=0;calYear++;} renderCalendar(); }
 
 function renderCalendar() {
     const now = new Date();
-    if (calYear === undefined) { calYear = now.getFullYear(); calMonth = now.getMonth(); }
-    document.getElementById('calLabel').textContent = `${MONTHS_TH[calMonth]} ${calYear + 543}`;
+    if (calYear===undefined) { calYear=now.getFullYear(); calMonth=now.getMonth(); }
+    document.getElementById('calLabel').textContent = `${MONTHS_TH[calMonth]} ${calYear+543}`;
 
-    const firstDay = new Date(calYear, calMonth, 1).getDay();
-    const daysInMonth = new Date(calYear, calMonth + 1, 0).getDate();
-    const daysInPrev = new Date(calYear, calMonth, 0).getDate();
+    const firstDay = new Date(calYear,calMonth,1).getDay();
+    const daysInMonth = new Date(calYear,calMonth+1,0).getDate();
+    const daysInPrev = new Date(calYear,calMonth,0).getDate();
 
-    // Build daily totals
+    // สร้าง dayMap จาก txs ที่ date format ถูกต้องแล้ว
     const dayMap = {};
     txs.forEach(t => {
-        if (!t.date) return;
-        const [y, m, d] = t.date.split('-').map(Number);
-        if (y === calYear && m === calMonth + 1) {
-            if (!dayMap[d]) dayMap[d] = { inc: 0, exp: 0, items: [] };
-            if (t.type === 'Income') dayMap[d].inc += +t.amount || 0;
-            else dayMap[d].exp += +t.amount || 0;
+        if (!t.date || t.date.length < 10) return;
+        const [y,m,d] = t.date.split('-').map(Number);
+        if (y===calYear && m===calMonth+1) {
+            if (!dayMap[d]) dayMap[d] = {inc:0, exp:0, items:[]};
+            if (t.type==='Income') dayMap[d].inc += +t.amount||0;
+            else dayMap[d].exp += +t.amount||0;
             dayMap[d].items.push(t);
         }
     });
@@ -553,85 +546,65 @@ function renderCalendar() {
     const grid = document.getElementById('calGrid');
     let html = DAYS_TH.map(d => `<div class="cal-dow">${d}</div>`).join('');
 
-    // prev month days
-    for (let i = firstDay - 1; i >= 0; i--) {
-        html += `<div class="cal-cell other-month"><div class="cal-day">${daysInPrev - i}</div></div>`;
-    }
-    // current month
-    for (let d = 1; d <= daysInMonth; d++) {
-        const dateStr = `${calYear}-${String(calMonth+1).padStart(2,'0')}-${String(d).padStart(2,'0')}`;
-        const isToday = dateStr === todayStr;
-        const isSel = calSelected === dateStr;
+    for (let i=firstDay-1; i>=0; i--)
+        html += `<div class="cal-cell other-month"><div class="cal-day">${daysInPrev-i}</div></div>`;
+
+    for (let d=1; d<=daysInMonth; d++) {
+        const ds = `${calYear}-${String(calMonth+1).padStart(2,'0')}-${String(d).padStart(2,'0')}`;
+        const isToday = ds===todayStr;
+        const isSel = calSelected===ds;
         const info = dayMap[d];
-        let dotsHtml = '';
-        if (info) {
-            dotsHtml = `<div class="cal-dot-wrap">
-                ${info.inc > 0 ? `<div class="cal-dot" style="background:#10b981"></div>` : ''}
-                ${info.exp > 0 ? `<div class="cal-dot" style="background:#f43f5e"></div>` : ''}
-            </div>`;
-        }
         let amtHtml = '';
         if (info) {
-            if (info.inc > 0) amtHtml += `<div class="cal-inc">+${fmtShort(info.inc)}</div>`;
-            if (info.exp > 0) amtHtml += `<div class="cal-exp">-${fmtShort(info.exp)}</div>`;
+            if (info.inc>0) amtHtml += `<div class="cal-inc">+${fmtShort(info.inc)}</div>`;
+            if (info.exp>0) amtHtml += `<div class="cal-exp">-${fmtShort(info.exp)}</div>`;
         }
-        html += `<div class="cal-cell ${isToday?'today':''} ${isSel?'selected':''}" onclick="selectCalDay('${dateStr}')">
+        html += `<div class="cal-cell ${isToday?'today':''} ${isSel?'selected':''}" onclick="selectCalDay('${ds}')">
             <div class="cal-day">${d}</div>
             ${amtHtml}
-            ${dotsHtml}
         </div>`;
     }
-    // next month
-    const total = firstDay + daysInMonth;
-    const rem = total % 7 === 0 ? 0 : 7 - (total % 7);
-    for (let i = 1; i <= rem; i++) {
+
+    const rem = (firstDay+daysInMonth)%7===0 ? 0 : 7-((firstDay+daysInMonth)%7);
+    for (let i=1; i<=rem; i++)
         html += `<div class="cal-cell other-month"><div class="cal-day">${i}</div></div>`;
-    }
+
     grid.innerHTML = html;
 
     if (calSelected) renderCalDetail(calSelected, dayMap);
     else document.getElementById('calDetail').innerHTML = '<div style="text-align:center;padding:16px;color:var(--gray-sub);font-size:13px">กดวันใดวันหนึ่งเพื่อดูรายละเอียด</div>';
 }
 
-function selectCalDay(dateStr) {
-    calSelected = calSelected === dateStr ? null : dateStr;
+function selectCalDay(ds) {
+    calSelected = calSelected===ds ? null : ds;
     renderCalendar();
 }
 
-function renderCalDetail(dateStr, dayMap) {
-    const [y, m, d] = dateStr.split('-').map(Number);
+function renderCalDetail(ds, dayMap) {
+    const [y,m,d] = ds.split('-').map(Number);
     const info = dayMap[d];
     const detail = document.getElementById('calDetail');
+    const title = `${d} ${MONTHS_TH[m-1]} ${y+543}`;
     if (!info) {
-        detail.innerHTML = `<div class="cal-detail"><div class="cal-detail-title">${d} ${MONTHS_TH[m-1]} ${y+543}</div><div style="color:var(--gray-sub);font-size:13px">ไม่มีรายการ</div></div>`;
+        detail.innerHTML = `<div class="cal-detail"><div class="cal-detail-title">${title}</div><div style="color:var(--gray-sub);font-size:13px;padding-top:4px">ไม่มีรายการ</div></div>`;
         return;
     }
     const bal = info.inc - info.exp;
-    detail.innerHTML = `
-        <div class="cal-detail">
-            <div class="cal-detail-title">${d} ${MONTHS_TH[m-1]} ${y+543}</div>
-            <div class="cal-summary">
-                <div class="cal-sum-item">
-                    <div class="cal-sum-label">รายรับ</div>
-                    <div class="cal-sum-val" style="color:var(--primary)">${fmt(info.inc)}</div>
-                </div>
-                <div class="cal-sum-item">
-                    <div class="cal-sum-label">รายจ่าย</div>
-                    <div class="cal-sum-val" style="color:var(--danger)">${fmt(info.exp)}</div>
-                </div>
-                <div class="cal-sum-item">
-                    <div class="cal-sum-label">คงเหลือ</div>
-                    <div class="cal-sum-val" style="color:${bal>=0?'var(--primary)':'var(--danger)'}">${fmt(bal)}</div>
-                </div>
-            </div>
-            ${info.items.map(t => {
-                const isInc = t.type === 'Income';
-                return `<div class="cal-detail-row">
-                    <span>${isInc?'⬆':'⬇'} ${t.item||'ไม่ระบุ'} <span style="font-size:11px;color:var(--gray-sub)">(${t.category})</span></span>
-                    <span style="font-weight:600;color:${isInc?'var(--primary)':'var(--danger)'}">${isInc?'+':'-'}${fmt(t.amount)}</span>
-                </div>`;
-            }).join('')}
-        </div>`;
+    detail.innerHTML = `<div class="cal-detail">
+        <div class="cal-detail-title">${title}</div>
+        <div class="cal-summary">
+            <div class="cal-sum-item"><div class="cal-sum-label">รายรับ</div><div class="cal-sum-val" style="color:var(--primary)">${fmt(info.inc)}</div></div>
+            <div class="cal-sum-item"><div class="cal-sum-label">รายจ่าย</div><div class="cal-sum-val" style="color:var(--danger)">${fmt(info.exp)}</div></div>
+            <div class="cal-sum-item"><div class="cal-sum-label">คงเหลือ</div><div class="cal-sum-val" style="color:${bal>=0?'var(--primary)':'var(--danger)'}">${fmt(bal)}</div></div>
+        </div>
+        ${info.items.map(t => {
+            const isInc = t.type==='Income';
+            return `<div class="cal-detail-row">
+                <span class="cal-detail-left">${isInc?'⬆':'⬇'} ${t.item||'ไม่ระบุ'} <span style="font-size:11px;color:var(--gray-sub)">(${t.category})</span></span>
+                <span style="font-weight:600;color:${isInc?'var(--primary)':'var(--danger)'}; flex-shrink:0">${isInc?'+':'-'}${fmt(t.amount)}</span>
+            </div>`;
+        }).join('')}
+    </div>`;
 }
 
 function exportCSV() {
